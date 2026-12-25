@@ -21,18 +21,18 @@
           "url": "https://fugaiii.github.io/petaltime/"
         },
         {
-          "id": 1493846870,
-          "repo": "whistletune",
-          "title": "Whistletune",
-          "text": "Your Apple Music song on Discord, for Linux",
-          "url": "https://github.com/fugaiii/whistletune"
-        },
-        {
           "id": 1508393352,
           "repo": "clawd-endless-adventure",
           "title": "Endless adventure",
           "text": "Clawd walks along a road that never ends",
           "url": "https://fugaiii.github.io/clawd-endless-adventure/"
+        },
+        {
+          "id": 1493846870,
+          "repo": "whistletune",
+          "title": "Whistletune",
+          "text": "Your Apple Music song on Discord, for Linux",
+          "url": "https://github.com/fugaiii/whistletune"
         }
       ]
     },
